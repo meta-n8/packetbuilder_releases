@@ -125,6 +125,17 @@ recover your packet the next time it starts.
 
 ---
 
+## What's new in v1.0.11
+
+* **Timelines across midnight:** with a 2330 takeoff, a 0015 landing now
+  prints +0:45 instead of -23:15. The order of the rows decides: a 1000 brief
+  listed above a 2330 takeoff prints -13:30.
+* **Takeoff row:** T/O ± counts from the row named exactly "Takeoff" (or
+  "T/O", "TO"), not from one that only mentions it, such as "Pre-takeoff
+  checks". That row can be moved, but not renamed or removed.
+* **Times like `0011:30`** are read as 00:11:30.
+* **Glideslope:** the approach plate card has a **GS** box next to DA/MDA.
+
 ## What's new in v1.0.10
 
 * **Better paper cover:** the printed contents now fill the card — one row
